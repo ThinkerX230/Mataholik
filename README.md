@@ -1,4 +1,5 @@
 # Mataholik - Sistem Pakar Penyakit Mata (PHP + SQLite)
+<img width="573" height="118" alt="logo" src="https://github.com/user-attachments/assets/50faaab6-947b-4233-8756-0599d6c9e128" />
 
 ## Menjalankan (localhost)
 1. Pastikan PHP 8+ dengan ekstensi `pdo_sqlite` (sudah aktif di XAMPP).
