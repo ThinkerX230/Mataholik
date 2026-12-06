@@ -1,0 +1,878 @@
+{
+ "penyakit": [
+  {
+   "kode": "P01",
+   "nama": "Selulitis Orbitalis",
+   "bagian": "Jaringan di dalam rongga tulang yang menampung bola mata (di sekitar dan di belakang bola mata)",
+   "deskripsi": "Infeksi pada jaringan di sekitar dan di belakang bola mata. Mata bisa terasa sangat sakit, tampak menonjol, merah, dan bengkak, serta sulit digerakkan. Kadang disertai demam. Kondisi ini serius dan perlu segera ditangani dokter.",
+   "penyebab": "Infeksi, umumnya oleh bakteri, pada jaringan lunak di dalam rongga mata; sering menjalar dari struktur di sekitarnya seperti sinus.",
+   "penanganan": "Kondisi gawat darurat; segera cari pertolongan dokter atau layanan gawat darurat.",
+   "darurat": true
+  },
+  {
+   "kode": "P02",
+   "nama": "Glaukoma",
+   "bagian": "Saraf mata (saraf yang mengirim gambar ke otak) dan saluran cairan di dalam mata",
+   "deskripsi": "Kerusakan pada saraf mata yang biasanya terjadi karena tekanan di dalam mata terlalu tinggi. Jika dibiarkan, penglihatan bisa berkurang sedikit demi sedikit hingga buta. Tanda yang bisa muncul antara lain mata sakit dan melihat lingkaran seperti pelangi di sekitar lampu.",
+   "penyebab": "Kerusakan saraf optik, umumnya berkaitan dengan tekanan di dalam bola mata yang meningkat akibat gangguan aliran cairan mata.",
+   "penanganan": "Segera periksakan ke dokter mata; bila nyeri mata hebat muncul mendadak disertai penglihatan menurun, segera ke layanan gawat darurat.",
+   "darurat": false
+  },
+  {
+   "kode": "P03",
+   "nama": "Katarak",
+   "bagian": "Lensa mata (bagian bening di dalam mata yang mengatur fokus penglihatan)",
+   "deskripsi": "Lensa mata menjadi keruh sehingga penglihatan terasa buram atau berkabut. Mata menjadi mudah silau dan ukuran kacamata sering berubah. Paling sering terjadi pada orang lanjut usia.",
+   "penyebab": "Kekeruhan pada lensa mata, umumnya berkaitan dengan usia, tetapi dapat dipengaruhi faktor lain.",
+   "penanganan": "Periksakan ke dokter mata; tindakan ditentukan berdasarkan tingkat gangguan penglihatan.",
+   "darurat": false
+  },
+  {
+   "kode": "P04",
+   "nama": "Konjungtivitis",
+   "bagian": "Selaput tipis bening yang menutupi bagian putih mata dan bagian dalam kelopak mata",
+   "deskripsi": "Radang pada selaput tipis yang melapisi mata, sering dikenal sebagai sakit mata merah. Mata biasanya merah, berair, terasa gatal, dan peka terhadap cahaya. Kadang ada kerak pada kelopak mata saat bangun tidur.",
+   "penyebab": "Infeksi virus atau bakteri, alergi, atau iritasi.",
+   "penanganan": "Penanganan disesuaikan dengan penyebab; jaga kebersihan mata, hindari menggosok mata, dan konsultasikan ke tenaga medis.",
+   "darurat": false
+  },
+  {
+   "kode": "P05",
+   "nama": "Uveitis",
+   "bagian": "Lapisan tengah bola mata, yang antara lain berisi selaput pelangi (bagian berwarna pada mata) dan banyak pembuluh darah",
+   "deskripsi": "Radang pada lapisan tengah bola mata. Mata bisa tampak meradang, berair, dan peka terhadap cahaya, serta bentuk atau ukuran pupil tampak berubah. Perlu diperiksa dokter karena bisa menimbulkan komplikasi jika dibiarkan.",
+   "penyebab": "Peradangan pada uvea (iris, badan siliar, dan koroid) yang dapat berkaitan dengan infeksi, penyakit autoimun, cedera, atau penyebab yang tidak diketahui.",
+   "penanganan": "Segera periksakan ke dokter mata karena dapat menimbulkan komplikasi bila tidak ditangani.",
+   "darurat": false
+  },
+  {
+   "kode": "P06",
+   "nama": "Degenerasi Makula",
+   "bagian": "Bagian tengah retina, yaitu bagian untuk melihat dengan tajam (retina adalah lapisan peka cahaya di bagian belakang mata)",
+   "deskripsi": "Kerusakan pada bagian tengah retina, umumnya karena bertambahnya usia. Penglihatan pada bagian tengah terganggu dan garis lurus tampak bergelombang. Biasanya tidak terasa nyeri dan sering hanya terjadi pada satu mata.",
+   "penyebab": "Kerusakan pada makula, bagian pusat retina, umumnya berkaitan dengan usia.",
+   "penanganan": "Periksakan ke dokter mata; penanganan ditentukan berdasarkan jenis dan tingkat keparahan.",
+   "darurat": false
+  },
+  {
+   "kode": "P07",
+   "nama": "Ablasio Retina",
+   "bagian": "Retina, yaitu lapisan peka cahaya di bagian belakang dalam mata",
+   "deskripsi": "Lapisan peka cahaya di belakang mata terlepas dari tempatnya sehingga penglihatan terganggu. Tandanya bisa berupa penglihatan kabur, bintik atau bayangan yang melayang, dan kilatan cahaya. Ini keadaan darurat; jika terlambat ditangani bisa menyebabkan kehilangan penglihatan.",
+   "penyebab": "Retina terlepas dari jaringan penyangganya, sering berkaitan dengan robekan retina.",
+   "penanganan": "Keadaan darurat; kilatan cahaya baru, bintik melayang mendadak, atau penglihatan menurun perlu segera diperiksa.",
+   "darurat": true
+  },
+  {
+   "kode": "P08",
+   "nama": "Pterygium",
+   "bagian": "Bagian putih mata dan kornea (selaput bening di depan bola mata)",
+   "deskripsi": "Pertumbuhan selaput berdaging dari bagian putih mata ke arah bagian hitam mata, sering disebut selaput daging. Mata bisa merah, berair, kering, terasa iritasi atau seperti ada benda asing, dan penglihatan bisa menjadi kabur.",
+   "penyebab": "Pertumbuhan jaringan konjungtiva ke arah kornea, berkaitan dengan paparan sinar matahari, debu, angin, dan iritasi mata yang berulang.",
+   "penanganan": "Lindungi mata dari debu dan sinar matahari, serta periksakan ke dokter; tindakan dipertimbangkan bila mengganggu penglihatan.",
+   "darurat": false
+  },
+  {
+   "kode": "P09",
+   "nama": "Miopia",
+   "bagian": "Bagian mata yang mengatur fokus cahaya: kornea (selaput bening di depan mata), lensa, dan panjang bola mata",
+   "deskripsi": "Dikenal sebagai rabun jauh atau mata minus: benda yang jauh terlihat kabur, sedangkan benda yang dekat umumnya masih terlihat jelas. Bisa disertai mata perih dan sakit kepala. Dapat dibantu dengan kacamata atau lensa kontak.",
+   "penyebab": "Bola mata yang terlalu panjang atau daya bias kornea dan lensa yang terlalu kuat sehingga cahaya terfokus di depan retina.",
+   "penanganan": "Pemeriksaan refraksi oleh tenaga profesional; koreksi dapat menggunakan kacamata atau lensa kontak.",
+   "darurat": false
+  },
+  {
+   "kode": "P10",
+   "nama": "Oftalmia Neonatorum",
+   "bagian": "Selaput tipis bening yang menutupi bagian putih mata dan bagian dalam kelopak mata bayi baru lahir",
+   "deskripsi": "Infeksi pada mata bayi yang baru lahir, biasanya tertular dari ibu saat persalinan. Mata bayi bisa tampak merah dan kelopak membengkak, dan bayi tampak tidak nyaman saat mata disentuh. Perlu segera dibawa ke dokter karena dapat mengancam penglihatan.",
+   "penyebab": "Infeksi pada mata bayi baru lahir, umumnya tertular dari ibu saat persalinan.",
+   "penanganan": "Segera bawa bayi ke dokter karena dapat mengancam penglihatan bila terlambat ditangani.",
+   "darurat": true
+  }
+ ],
+ "gejala": [
+  {
+   "kode": "G01",
+   "nama": "Mata nyeri hebat",
+   "deskripsi": "Mata terasa sangat sakit atau nyeri berat.",
+   "pertanyaan": "Apakah mata Anda terasa sangat nyeri?"
+  },
+  {
+   "kode": "G02",
+   "nama": "Mata menonjol",
+   "deskripsi": "Bola mata tampak lebih menonjol ke depan dibandingkan kondisi normal.",
+   "pertanyaan": "Apakah bola mata Anda tampak menonjol?"
+  },
+  {
+   "kode": "G03",
+   "nama": "Penglihatan kabur",
+   "deskripsi": "Objek yang dilihat tidak tampak jelas atau ketajaman penglihatan menurun.",
+   "pertanyaan": "Apakah penglihatan Anda terlihat kabur?"
+  },
+  {
+   "kode": "G04",
+   "nama": "Peka terhadap cahaya",
+   "deskripsi": "Mata terasa tidak nyaman atau terganggu ketika terkena cahaya.",
+   "pertanyaan": "Apakah mata Anda terasa tidak nyaman ketika terkena cahaya?"
+  },
+  {
+   "kode": "G05",
+   "nama": "Mata merah",
+   "deskripsi": "Bagian putih mata atau area sekitar mata tampak kemerahan.",
+   "pertanyaan": "Apakah mata Anda tampak merah?"
+  },
+  {
+   "kode": "G06",
+   "nama": "Mata berair",
+   "deskripsi": "Mata sering mengeluarkan air mata tanpa sebab menangis.",
+   "pertanyaan": "Apakah mata Anda sering berair?"
+  },
+  {
+   "kode": "G07",
+   "nama": "Mata perih",
+   "deskripsi": "Mata terasa perih atau seperti terbakar.",
+   "pertanyaan": "Apakah mata Anda terasa perih?"
+  },
+  {
+   "kode": "G08",
+   "nama": "Mata gatal",
+   "deskripsi": "Mata terasa gatal sehingga timbul keinginan untuk menggaruk atau menggosok mata.",
+   "pertanyaan": "Apakah mata Anda terasa gatal?"
+  },
+  {
+   "kode": "G09",
+   "nama": "Kelopak mata membengkak",
+   "deskripsi": "Kelopak mata tampak membesar atau bengkak dibandingkan kondisi normal.",
+   "pertanyaan": "Apakah kelopak mata Anda membengkak?"
+  },
+  {
+   "kode": "G10",
+   "nama": "Mata ungu",
+   "deskripsi": "Mata atau area sekitar mata tampak berwarna keunguan.",
+   "pertanyaan": "Apakah mata atau area sekitar mata Anda tampak keunguan?"
+  },
+  {
+   "kode": "G11",
+   "nama": "Mata sakit",
+   "deskripsi": "Mata terasa sakit pada bagian tertentu maupun keseluruhan mata.",
+   "pertanyaan": "Apakah mata Anda terasa sakit?"
+  },
+  {
+   "kode": "G12",
+   "nama": "Air mata berlebihan",
+   "deskripsi": "Mata mengeluarkan air mata secara berlebihan.",
+   "pertanyaan": "Apakah mata Anda mengeluarkan air mata secara berlebihan?"
+  },
+  {
+   "kode": "G13",
+   "nama": "Mata tegang",
+   "deskripsi": "Mata terasa tegang atau tertekan.",
+   "pertanyaan": "Apakah mata Anda terasa tegang?"
+  },
+  {
+   "kode": "G14",
+   "nama": "Mata meradang",
+   "deskripsi": "Mata tampak atau terasa mengalami peradangan, misalnya merah, panas, atau nyeri.",
+   "pertanyaan": "Apakah mata Anda tampak meradang?"
+  },
+  {
+   "kode": "G15",
+   "nama": "Mata kering",
+   "deskripsi": "Permukaan mata terasa kurang lembap sehingga menimbulkan rasa tidak nyaman.",
+   "pertanyaan": "Apakah mata Anda terasa kering?"
+  },
+  {
+   "kode": "G16",
+   "nama": "Mata iritasi",
+   "deskripsi": "Mata terasa perih, panas, atau tidak nyaman akibat iritasi.",
+   "pertanyaan": "Apakah mata Anda terasa iritasi?"
+  },
+  {
+   "kode": "G17",
+   "nama": "Mata nyeri bila ditekan",
+   "deskripsi": "Mata terasa sakit ketika disentuh atau ditekan.",
+   "pertanyaan": "Apakah mata Anda terasa nyeri ketika ditekan?"
+  },
+  {
+   "kode": "G18",
+   "nama": "Demam",
+   "deskripsi": "Suhu tubuh meningkat di atas normal.",
+   "pertanyaan": "Apakah Anda sedang demam?"
+  },
+  {
+   "kode": "G19",
+   "nama": "Menekan kedipan berlebihan",
+   "deskripsi": "Kedipan mata yang tidak wajar atau berlebihan.",
+   "pertanyaan": "Apakah Anda mengalami kedipan mata yang berlebihan?"
+  },
+  {
+   "kode": "G20",
+   "nama": "Pada siang hari penglihatan menurun",
+   "deskripsi": "Penglihatan terasa lebih buruk pada siang hari atau di tempat terang.",
+   "pertanyaan": "Apakah penglihatan Anda menurun pada siang hari?"
+  },
+  {
+   "kode": "G21",
+   "nama": "Pergerakan mata terbatas",
+   "deskripsi": "Bola mata sulit digerakkan ke berbagai arah.",
+   "pertanyaan": "Apakah Anda sulit menggerakkan bola mata ke segala arah?"
+  },
+  {
+   "kode": "G22",
+   "nama": "Mata tampak mengkilat",
+   "deskripsi": "Permukaan mata atau kulit di sekitar mata tampak mengkilap.",
+   "pertanyaan": "Apakah mata Anda tampak mengkilat?"
+  },
+  {
+   "kode": "G23",
+   "nama": "Bola mata membengkak dan tampak berkabut",
+   "deskripsi": "Bola mata tampak membengkak dan permukaannya terlihat berkabut.",
+   "pertanyaan": "Apakah bola mata Anda membengkak dan tampak berkabut?"
+  },
+  {
+   "kode": "G24",
+   "nama": "Sumber cahaya berwarna pelangi bila memandang lampu neon",
+   "deskripsi": "Cahaya lampu tampak dikelilingi lingkaran berwarna seperti pelangi.",
+   "pertanyaan": "Apakah Anda melihat lingkaran seperti pelangi di sekitar lampu neon?"
+  },
+  {
+   "kode": "G25",
+   "nama": "Penglihatan yang tadinya kabur lama-kelamaan menjadi normal",
+   "deskripsi": "Penglihatan kabur yang membaik kembali dengan sendirinya seiring waktu.",
+   "pertanyaan": "Apakah penglihatan kabur Anda lama-kelamaan kembali normal dengan sendirinya?"
+  },
+  {
+   "kode": "G26",
+   "nama": "Malam hari kesulitan melihat",
+   "deskripsi": "Kesulitan melihat objek pada malam hari atau di tempat minim cahaya.",
+   "pertanyaan": "Apakah Anda kesulitan melihat pada malam hari?"
+  },
+  {
+   "kode": "G27",
+   "nama": "Mata silau akan cahaya",
+   "deskripsi": "Cahaya terasa terlalu terang dan menyilaukan.",
+   "pertanyaan": "Apakah mata Anda mudah silau terhadap cahaya?"
+  },
+  {
+   "kode": "G28",
+   "nama": "Sering ganti kacamata",
+   "deskripsi": "Ukuran kacamata sering harus diganti karena penglihatan berubah.",
+   "pertanyaan": "Apakah Anda sering berganti ukuran kacamata?"
+  },
+  {
+   "kode": "G29",
+   "nama": "Lensa mata membengkak",
+   "deskripsi": "Lensa mata mengalami pembengkakan atau pembesaran.",
+   "pertanyaan": "Apakah lensa mata Anda didiagnosis membengkak?"
+  },
+  {
+   "kode": "G30",
+   "nama": "Berbentuk keropeng pada kelopak mata ketika bangun pada siang hari",
+   "deskripsi": "Terdapat keropeng atau kerak pada kelopak mata ketika bangun.",
+   "pertanyaan": "Apakah terdapat keropeng pada kelopak mata ketika Anda bangun?"
+  },
+  {
+   "kode": "G31",
+   "nama": "Mata mempersempit, perubahan bentuk",
+   "deskripsi": "Pupil atau bentuk mata tampak menyempit atau berubah bentuk.",
+   "pertanyaan": "Apakah pupil atau bentuk mata Anda tampak menyempit atau berubah?"
+  },
+  {
+   "kode": "G32",
+   "nama": "Benjolan pada mata bagian atas atau bawah",
+   "deskripsi": "Muncul benjolan pada bagian atas atau bawah mata.",
+   "pertanyaan": "Apakah terdapat benjolan pada mata bagian atas atau bawah?"
+  },
+  {
+   "kode": "G33",
+   "nama": "Gangguan penglihatan pada salah satu mata",
+   "deskripsi": "Gangguan penglihatan hanya terjadi pada satu mata.",
+   "pertanyaan": "Apakah gangguan penglihatan hanya terjadi pada salah satu mata?"
+  },
+  {
+   "kode": "G34",
+   "nama": "Garis mata lurus terlihat bergelombang",
+   "deskripsi": "Garis lurus tampak bengkok atau bergelombang.",
+   "pertanyaan": "Apakah garis lurus tampak bergelombang di penglihatan Anda?"
+  },
+  {
+   "kode": "G35",
+   "nama": "Mata tidak nyeri",
+   "deskripsi": "Mata tidak terasa sakit meskipun terdapat gangguan penglihatan.",
+   "pertanyaan": "Apakah mata Anda tidak terasa nyeri?"
+  },
+  {
+   "kode": "G36",
+   "nama": "Mata melihat melayang-layang",
+   "deskripsi": "Terlihat bintik, benang, atau bayangan kecil yang melayang dalam penglihatan.",
+   "pertanyaan": "Apakah Anda melihat bintik atau bayangan yang melayang-layang?"
+  },
+  {
+   "kode": "G37",
+   "nama": "Mata melihat kilatan cahaya",
+   "deskripsi": "Terlihat kilatan cahaya secara tiba-tiba tanpa sumber cahaya nyata.",
+   "pertanyaan": "Apakah Anda melihat kilatan cahaya tanpa ada sumber cahaya?"
+  },
+  {
+   "kode": "G38",
+   "nama": "Seperti ada benda asing di mata",
+   "deskripsi": "Mata terasa seperti kemasukan debu, pasir, atau benda asing.",
+   "pertanyaan": "Apakah mata terasa seperti ada benda asing?"
+  },
+  {
+   "kode": "G39",
+   "nama": "Sakit kepala",
+   "deskripsi": "Terasa sakit pada bagian kepala.",
+   "pertanyaan": "Apakah Anda mengalami sakit kepala?"
+  },
+  {
+   "kode": "G40",
+   "nama": "Riwayat penyakit menular seksual pada ibu",
+   "deskripsi": "Ibu dari bayi memiliki riwayat penyakit menular seksual.",
+   "pertanyaan": "Apakah ibu bayi memiliki riwayat penyakit menular seksual?"
+  },
+  {
+   "kode": "G41",
+   "nama": "Mata membengkak",
+   "deskripsi": "Mata tampak membengkak.",
+   "pertanyaan": "Apakah mata Anda membengkak?"
+  }
+ ],
+ "cf": [
+  {
+   "penyakit": "P01",
+   "gejala": "G01",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G02",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G21",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G09",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G22",
+   "cf": -1.0
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G05",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G10",
+   "cf": -1.0
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G18",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P01",
+   "gejala": "G23",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P02",
+   "gejala": "G24",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P02",
+   "gejala": "G11",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P02",
+   "gejala": "G41",
+   "cf": -0.4
+  },
+  {
+   "penyakit": "P02",
+   "gejala": "G25",
+   "cf": -1.0
+  },
+  {
+   "penyakit": "P02",
+   "gejala": "G19",
+   "cf": -0.6
+  },
+  {
+   "penyakit": "P03",
+   "gejala": "G26",
+   "cf": -0.6
+  },
+  {
+   "penyakit": "P03",
+   "gejala": "G20",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P03",
+   "gejala": "G27",
+   "cf": 0.8
+  },
+  {
+   "penyakit": "P03",
+   "gejala": "G28",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P03",
+   "gejala": "G01",
+   "cf": -0.8
+  },
+  {
+   "penyakit": "P03",
+   "gejala": "G29",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P04",
+   "gejala": "G06",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P04",
+   "gejala": "G01",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P04",
+   "gejala": "G08",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P04",
+   "gejala": "G03",
+   "cf": -0.8
+  },
+  {
+   "penyakit": "P04",
+   "gejala": "G04",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P04",
+   "gejala": "G30",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P05",
+   "gejala": "G04",
+   "cf": 0.8
+  },
+  {
+   "penyakit": "P05",
+   "gejala": "G06",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P05",
+   "gejala": "G14",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P05",
+   "gejala": "G31",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P05",
+   "gejala": "G32",
+   "cf": -1.0
+  },
+  {
+   "penyakit": "P06",
+   "gejala": "G33",
+   "cf": 0.8
+  },
+  {
+   "penyakit": "P06",
+   "gejala": "G34",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P06",
+   "gejala": "G35",
+   "cf": 1.0
+  },
+  {
+   "penyakit": "P07",
+   "gejala": "G03",
+   "cf": 0.8
+  },
+  {
+   "penyakit": "P07",
+   "gejala": "G13",
+   "cf": -0.8
+  },
+  {
+   "penyakit": "P07",
+   "gejala": "G36",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P07",
+   "gejala": "G37",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P08",
+   "gejala": "G03",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P08",
+   "gejala": "G05",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P08",
+   "gejala": "G06",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P08",
+   "gejala": "G15",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P08",
+   "gejala": "G16",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P08",
+   "gejala": "G32",
+   "cf": -0.8
+  },
+  {
+   "penyakit": "P08",
+   "gejala": "G38",
+   "cf": 0.8
+  },
+  {
+   "penyakit": "P09",
+   "gejala": "G01",
+   "cf": -1.0
+  },
+  {
+   "penyakit": "P09",
+   "gejala": "G07",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P09",
+   "gejala": "G12",
+   "cf": -0.6
+  },
+  {
+   "penyakit": "P09",
+   "gejala": "G39",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P10",
+   "gejala": "G03",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P10",
+   "gejala": "G05",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P10",
+   "gejala": "G09",
+   "cf": 0.6
+  },
+  {
+   "penyakit": "P10",
+   "gejala": "G17",
+   "cf": 0.4
+  },
+  {
+   "penyakit": "P10",
+   "gejala": "G40",
+   "cf": 0.8
+  }
+ ],
+ "rules": [
+  {
+   "gejala": [
+    "G01",
+    "G02"
+   ],
+   "penyakit": "P01"
+  },
+  {
+   "gejala": [
+    "G11",
+    "G24"
+   ],
+   "penyakit": "P02"
+  },
+  {
+   "gejala": [
+    "G20",
+    "G27"
+   ],
+   "penyakit": "P03"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G06"
+   ],
+   "penyakit": "P04"
+  },
+  {
+   "gejala": [
+    "G04",
+    "G06"
+   ],
+   "penyakit": "P05"
+  },
+  {
+   "gejala": [
+    "G33",
+    "G35"
+   ],
+   "penyakit": "P06"
+  },
+  {
+   "gejala": [
+    "G03",
+    "G36"
+   ],
+   "penyakit": "P07"
+  },
+  {
+   "gejala": [
+    "G05",
+    "G38"
+   ],
+   "penyakit": "P08"
+  },
+  {
+   "gejala": [
+    "G07",
+    "G39"
+   ],
+   "penyakit": "P09"
+  },
+  {
+   "gejala": [
+    "G03",
+    "G40"
+   ],
+   "penyakit": "P10"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G02",
+    "G05"
+   ],
+   "penyakit": "P01"
+  },
+  {
+   "gejala": [
+    "G20",
+    "G27",
+    "G28"
+   ],
+   "penyakit": "P03"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G04",
+    "G06"
+   ],
+   "penyakit": "P04"
+  },
+  {
+   "gejala": [
+    "G04",
+    "G06",
+    "G14"
+   ],
+   "penyakit": "P05"
+  },
+  {
+   "gejala": [
+    "G33",
+    "G34",
+    "G35"
+   ],
+   "penyakit": "P06"
+  },
+  {
+   "gejala": [
+    "G03",
+    "G36",
+    "G37"
+   ],
+   "penyakit": "P07"
+  },
+  {
+   "gejala": [
+    "G05",
+    "G06",
+    "G38"
+   ],
+   "penyakit": "P08"
+  },
+  {
+   "gejala": [
+    "G03",
+    "G05",
+    "G40"
+   ],
+   "penyakit": "P10"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G02",
+    "G05",
+    "G09"
+   ],
+   "penyakit": "P01"
+  },
+  {
+   "gejala": [
+    "G20",
+    "G27",
+    "G28",
+    "G29"
+   ],
+   "penyakit": "P03"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G04",
+    "G06",
+    "G08"
+   ],
+   "penyakit": "P04"
+  },
+  {
+   "gejala": [
+    "G04",
+    "G06",
+    "G14",
+    "G31"
+   ],
+   "penyakit": "P05"
+  },
+  {
+   "gejala": [
+    "G05",
+    "G06",
+    "G15",
+    "G38"
+   ],
+   "penyakit": "P08"
+  },
+  {
+   "gejala": [
+    "G03",
+    "G05",
+    "G09",
+    "G40"
+   ],
+   "penyakit": "P10"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G02",
+    "G05",
+    "G09",
+    "G21"
+   ],
+   "penyakit": "P01"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G04",
+    "G06",
+    "G08",
+    "G30"
+   ],
+   "penyakit": "P04"
+  },
+  {
+   "gejala": [
+    "G05",
+    "G06",
+    "G15",
+    "G16",
+    "G38"
+   ],
+   "penyakit": "P08"
+  },
+  {
+   "gejala": [
+    "G03",
+    "G05",
+    "G09",
+    "G17",
+    "G40"
+   ],
+   "penyakit": "P10"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G02",
+    "G05",
+    "G09",
+    "G18",
+    "G21"
+   ],
+   "penyakit": "P01"
+  },
+  {
+   "gejala": [
+    "G03",
+    "G05",
+    "G06",
+    "G15",
+    "G16",
+    "G38"
+   ],
+   "penyakit": "P08"
+  },
+  {
+   "gejala": [
+    "G01",
+    "G02",
+    "G05",
+    "G09",
+    "G18",
+    "G21",
+    "G23"
+   ],
+   "penyakit": "P01"
+  }
+ ]
+}
