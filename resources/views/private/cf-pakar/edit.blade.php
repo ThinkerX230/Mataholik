@@ -7,7 +7,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body class="min-h-screen bg-[#FDFDFC] dark:bg-[#0a0a0a] text-[#1b1b18] dark:text-slate-100 flex flex-col antialiased">
+<body class="flex min-h-screen flex-col bg-slate-100 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
 
     <x-private-header />
 
@@ -102,6 +102,8 @@
 
                             {{-- CF Pakar --}}
                             <div>
+                                @php($nilaiCf = old('cf', $cf_pakar->cf))
+
                                 <label for="cf" class="block text-sm font-semibold mb-2">
                                     Nilai CF Pakar
                                 </label>
@@ -110,7 +112,7 @@
                                     type="number"
                                     id="cf"
                                     name="cf"
-                                    value="{{ old('cf', $cf_pakar->cf) }}"
+                                    value="{{ $nilaiCf === '' ? '' : rtrim(rtrim(number_format((float) $nilaiCf, 4, '.', ''), '0'), '.') }}"
                                     min="-1"
                                     max="1"
                                     step="0.0001"

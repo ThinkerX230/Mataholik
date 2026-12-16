@@ -5,12 +5,12 @@
     'totalAturan' => 0,
 ])
 
-<main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1">
+<main class="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6 lg:px-8">
 
     {{-- Header Dashboard --}}
     <section class="mb-8 space-y-2">
 
-        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-100 dark:bg-blue-950 text-blue-800 dark:text-blue-200 text-xs font-semibold">
+        <div class="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-blue-800 shadow-sm dark:border-blue-900 dark:bg-slate-900 dark:text-blue-200">
             <span>Panel Administrasi</span>
             <span>•</span>
             <span>MATAHOLIC</span>
@@ -44,7 +44,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
 
             {{-- Total Penyakit --}}
-            <div class="rounded-2xl bg-[#A5B4FC] dark:bg-indigo-950/90 border border-indigo-300/70 dark:border-indigo-700 p-5 shadow-sm">
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
 
                 <div class="flex items-center justify-between">
 
@@ -58,9 +58,9 @@
                         </h3>
                     </div>
 
-                    <div class="w-12 h-12 rounded-xl bg-white/50 dark:bg-indigo-900/70 flex items-center justify-center">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 dark:bg-blue-950/60">
 
-                        <svg class="w-7 h-7 text-slate-900 dark:text-indigo-200"
+                        <svg class="h-7 w-7 text-blue-700 dark:text-blue-300"
                             viewBox="0 0 24 24" fill="none">
                             <path d="M12 3C7 3 3 7 3 12C3 17 7 21 12 21C17 21 21 17 21 12C21 7 17 3 12 3Z"
                                 stroke="currentColor" stroke-width="1.7"/>
@@ -74,7 +74,7 @@
 
 
             {{-- Total Gejala --}}
-            <div class="rounded-2xl bg-[#A5B4FC] dark:bg-indigo-950/90 border border-indigo-300/70 dark:border-indigo-700 p-5 shadow-sm">
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
 
                 <div class="flex items-center justify-between">
 
@@ -88,9 +88,9 @@
                         </h3>
                     </div>
 
-                    <div class="w-12 h-12 rounded-xl bg-white/50 dark:bg-indigo-900/70 flex items-center justify-center">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-50 dark:bg-indigo-950/60">
 
-                        <svg class="w-7 h-7 text-slate-900 dark:text-indigo-200"
+                        <svg class="h-7 w-7 text-indigo-700 dark:text-indigo-300"
                             viewBox="0 0 24 24" fill="none">
                             <path d="M12 3L14.5 9.5L21 12L14.5 14.5L12 21L9.5 14.5L3 12L9.5 9.5L12 3Z"
                                 stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
@@ -102,7 +102,7 @@
 
 
             {{-- Total Pertanyaan --}}
-            <div class="rounded-2xl bg-[#A5B4FC] dark:bg-indigo-950/90 border border-indigo-300/70 dark:border-indigo-700 p-5 shadow-sm">
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
 
                 <div class="flex items-center justify-between">
 
@@ -116,9 +116,9 @@
                         </h3>
                     </div>
 
-                    <div class="w-12 h-12 rounded-xl bg-white/50 dark:bg-indigo-900/70 flex items-center justify-center">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-50 dark:bg-amber-950/40">
 
-                        <svg class="w-7 h-7 text-slate-900 dark:text-indigo-200"
+                        <svg class="h-7 w-7 text-amber-700 dark:text-amber-300"
                             viewBox="0 0 24 24" fill="none">
                             <path d="M8 4H16M8 8H16M8 12H13M5 3H19V21H5V3Z"
                                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -130,7 +130,7 @@
 
 
             {{-- Total Aturan --}}
-            <div class="rounded-2xl bg-[#A5B4FC] dark:bg-indigo-950/90 border border-indigo-300/70 dark:border-indigo-700 p-5 shadow-sm">
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
 
                 <div class="flex items-center justify-between">
 
@@ -144,9 +144,9 @@
                         </h3>
                     </div>
 
-                    <div class="w-12 h-12 rounded-xl bg-white/50 dark:bg-indigo-900/70 flex items-center justify-center">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 dark:bg-emerald-950/40">
 
-                        <svg class="w-7 h-7 text-slate-900 dark:text-indigo-200"
+                        <svg class="h-7 w-7 text-emerald-700 dark:text-emerald-300"
                             viewBox="0 0 24 24" fill="none">
                             <path d="M4 5H20M4 12H20M4 19H20M8 3V7M16 10V14M10 17V21"
                                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
@@ -164,7 +164,7 @@
     {{-- Informasi Sistem --}}
     <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-8">
 
-        <div class="lg:col-span-7 rounded-2xl bg-slate-100/90 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 p-6 space-y-3">
+        <div class="space-y-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:col-span-7">
 
             <h2 class="text-lg font-bold text-[#1b1b18] dark:text-white">
                 Informasi Sistem
@@ -186,29 +186,29 @@
 
 
         {{-- Informasi Metode --}}
-        <div class="lg:col-span-5 rounded-2xl bg-[#60A5FA] dark:bg-blue-950/90 border border-blue-400/40 dark:border-blue-800 p-6 shadow-sm">
+        <div class="rounded-2xl border border-blue-200 bg-blue-50 p-6 shadow-sm dark:border-blue-900 dark:bg-blue-950/50 lg:col-span-5">
 
             <div class="flex items-center gap-2 mb-4">
 
-                <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-white/50 dark:bg-blue-900">
-                    <svg class="w-6 h-6 text-slate-900 dark:text-blue-200"
+                <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white text-blue-700 dark:bg-blue-900 dark:text-blue-200">
+                    <svg class="h-6 w-6"
                         viewBox="0 0 24 24" fill="none">
                         <path d="M12 3V21M3 12H21M5.6 5.6L18.4 18.4M18.4 5.6L5.6 18.4"
                             stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
                     </svg>
                 </span>
 
-                <h2 class="text-lg font-bold text-[#1b1b18] dark:text-white">
+                <h2 class="text-lg font-bold text-blue-950 dark:text-white">
                     Metode Diagnosa
                 </h2>
 
             </div>
 
-            <h3 class="text-2xl font-extrabold text-[#1b1b18] dark:text-white mb-2">
+            <h3 class="mb-2 text-2xl font-extrabold text-blue-950 dark:text-white">
                 Certainty Factor
             </h3>
 
-            <p class="text-sm text-slate-800 dark:text-blue-100 leading-relaxed">
+            <p class="text-sm leading-relaxed text-blue-900 dark:text-blue-100">
                 Metode yang digunakan untuk merepresentasikan tingkat keyakinan
                 terhadap suatu hipotesis berdasarkan bukti atau gejala yang
                 diperoleh dari pengguna.
@@ -229,7 +229,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 
             <a href="#"
-                class="group rounded-2xl bg-white/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 p-5 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-md transition">
+                class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700">
 
                 <h3 class="font-bold text-[#1b1b18] dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition">
                     Kelola Data Penyakit
@@ -243,7 +243,7 @@
 
 
             <a href="#"
-                class="group rounded-2xl bg-white/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 p-5 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-md transition">
+                class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700">
 
                 <h3 class="font-bold text-[#1b1b18] dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition">
                     Kelola Data Gejala
@@ -257,7 +257,7 @@
 
 
             <a href="#"
-                class="group rounded-2xl bg-white/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 p-5 hover:border-blue-400 dark:hover:border-blue-700 hover:shadow-md transition">
+                class="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-300 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700">
 
                 <h3 class="font-bold text-[#1b1b18] dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition">
                     Kelola Basis Aturan

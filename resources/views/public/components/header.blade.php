@@ -1,10 +1,10 @@
-<header class="sticky top-0 z-30 w-full bg-[#60A5FA] dark:bg-blue-950 border-b border-blue-400/40 px-4 sm:px-8 py-3">
-    <div class="mx-auto flex items-center justify-between gap-4">
+<header class="sticky top-0 z-30 w-full border-b border-slate-200/80 bg-white/90 px-4 py-3 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/90 sm:px-8">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4">
         <a href="{{ url('/') }}" class="flex items-center gap-3">
-            <img src="{{ asset('images/logo.png') }}" alt="Logo Mataholic" class="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-xl bg-white/90 p-1">
-            <div class="leading-tight text-[#1b1b18] dark:text-white">
-                <div class="text-lg sm:text-xl font-extrabold tracking-tight">MATAHOLIC</div>
-                <div class="text-xs font-semibold tracking-widest uppercase opacity-85">Eye Expert</div>
+            <img src="{{ asset('images/logo.png') }}" alt="" class="h-10 w-10 rounded-2xl bg-blue-50 object-contain p-1.5 dark:bg-slate-800 sm:h-11 sm:w-11">
+            <div class="leading-tight text-slate-950 dark:text-white">
+                <div class="text-base font-black tracking-tight sm:text-lg">MATAHOLIC</div>
+                <div class="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400">Eye Expert</div>
             </div>
         </a>
 
@@ -13,14 +13,14 @@
                 @auth
                     <a
                         href="{{ url('/dashboard') }}"
-                        class="px-4 py-2 rounded-full bg-white dark:bg-slate-900 text-[#1b1b18] dark:text-white border border-blue-700/25 dark:border-blue-400/40 hover:bg-blue-50 dark:hover:bg-slate-800 transition"
+                        class="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
                     >
                         Panel Admin
                     </a>
                 @else
                     <a
                         href="{{ route('login') }}"
-                        class="px-3.5 py-1.5 rounded-full bg-white/80 hover:bg-white dark:bg-slate-900/80 dark:hover:bg-slate-900 text-[#1b1b18] dark:text-slate-100 border border-blue-900/15 dark:border-blue-400/30 text-xs sm:text-sm transition"
+                        class="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs text-slate-700 transition hover:border-blue-300 hover:bg-blue-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800 sm:text-sm"
                     >
                         Login Admin
                     </a>

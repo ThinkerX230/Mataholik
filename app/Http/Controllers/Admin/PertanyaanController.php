@@ -13,6 +13,7 @@ class PertanyaanController extends Controller
 {
     public function index()
     {
+        // Muat gejala dan pertanyaan induk sekaligus untuk daftar admin.
         $pertanyaan = Pertanyaan::with(['gejala', 'induk'])
             ->orderBy('kode')
             ->paginate(10);
@@ -22,10 +23,12 @@ class PertanyaanController extends Controller
 
     public function create()
     {
+        // Satu gejala hanya boleh memiliki satu pertanyaan.
         $gejala = Gejala::whereDoesntHave('pertanyaan')
             ->orderBy('kode')
             ->get();
 
+        // Siapkan pertanyaan yang dapat dijadikan induk.
         $calonInduk = $this->calonInduk();
 
         return view('private.pertanyaan.create', compact('gejala', 'calonInduk'));
@@ -66,6 +69,7 @@ class PertanyaanController extends Controller
             'induk.*.different' => 'Pertanyaan tidak boleh menjadi induk dirinya sendiri.',
         ]);
 
+        // Simpan pertanyaannya sebelum menghubungkan pertanyaan induk.
         $pertanyaan = Pertanyaan::create([
             'kode' => $validated['kode'],
             'gejala_kode' => $validated['gejala_kode'],
@@ -82,6 +86,7 @@ class PertanyaanController extends Controller
 
     public function edit(Pertanyaan $pertanyaan)
     {
+        // Sertakan gejala saat ini agar tetap bisa dipilih ketika mengedit.
         $gejala = Gejala::whereDoesntHave('pertanyaan')
             ->orWhere('kode', $pertanyaan->gejala_kode)
             ->orderBy('kode')
@@ -135,7 +140,7 @@ class PertanyaanController extends Controller
             'induk.*.different' => 'Pertanyaan tidak boleh menjadi induk dirinya sendiri.',
         ]);
 
-        // Relasi induk lama terikat pada kode gejala lama.
+        // Relasi induk memakai kode gejala, jadi hapus relasi lama sebelum kodenya berubah.
         DB::table('pertanyaan_induk')
             ->where('gejala_kode', $pertanyaan->gejala_kode)
             ->delete();
@@ -156,7 +161,7 @@ class PertanyaanController extends Controller
 
     public function destroy(Pertanyaan $pertanyaan)
     {
-        // Hapus relasi pohon (sebagai anak maupun sebagai induk).
+        // Hapus relasi sebagai anak maupun induk agar tidak menyisakan tautan.
         DB::table('pertanyaan_induk')
             ->where('gejala_kode', $pertanyaan->gejala_kode)
             ->orWhere('induk_gejala_kode', $pertanyaan->gejala_kode)

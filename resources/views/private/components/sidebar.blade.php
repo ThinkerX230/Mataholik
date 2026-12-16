@@ -1,11 +1,11 @@
 @php
-    $activeClass = 'bg-blue-100 dark:bg-indigo-950/80 text-blue-800 dark:text-indigo-200 border border-blue-200/70 dark:border-indigo-800/70 font-semibold';
-    $inactiveClass = 'text-slate-600 dark:text-slate-300 border border-transparent hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-blue-700 dark:hover:text-blue-300 font-medium';
+    $activeClass = 'bg-blue-50 dark:bg-blue-950/60 text-blue-800 dark:text-blue-200 border border-blue-200 dark:border-blue-900 font-semibold shadow-sm';
+    $inactiveClass = 'text-slate-600 dark:text-slate-300 border border-transparent hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-blue-700 dark:hover:text-blue-300 font-medium';
 @endphp
 
-<aside class="w-full lg:w-64 shrink-0 bg-white/80 dark:bg-slate-900/80 border-b lg:border-b-0 lg:border-r border-slate-200 dark:border-slate-800">
+<aside class="w-full shrink-0 border-b border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900 lg:min-h-full lg:w-64 lg:border-b-0 lg:border-r lg:shadow-[1px_0_0_rgba(15,23,42,0.03)]">
 
-    <div class="p-4 sm:p-5">
+    <div class="p-4 sm:p-5 lg:sticky lg:top-24">
 
         <div class="mb-6">
             <p class="px-3 mb-3 text-xs font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500">

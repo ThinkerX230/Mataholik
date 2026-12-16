@@ -232,7 +232,7 @@
 
                                     <td class="px-5 py-4 text-center">
                                         @if ($konsultasi->diagnosis_cf !== null)
-                                            {{ number_format((float) $konsultasi->diagnosis_cf, 4) }}
+                                            {{ rtrim(rtrim(number_format((float) $konsultasi->diagnosis_cf, 4, '.', ''), '0'), '.') }}
                                         @else
                                             -
                                         @endif

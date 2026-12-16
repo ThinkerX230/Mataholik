@@ -1,3 +1,3 @@
-<footer class="w-full py-4 px-4 text-center text-xs text-slate-500 dark:text-slate-400">
-    MATAHOLIC Eye Expert • Tugas Besar Sistem Pakar (Certainty Factor)
+<footer class="w-full px-4 py-6 text-center text-xs font-medium tracking-wide text-slate-400 dark:text-slate-500">
+    MATAHOLIC Eye Expert
 </footer>

@@ -163,8 +163,14 @@
 
 <main
     x-data="konsultasiForm(@js($pertanyaanList), (v) => activeBody = v)"
-    class="max-w-5xl w-full mx-auto px-4 sm:px-8 py-8 lg:py-12 flex-1"
+    class="mx-auto w-full max-w-4xl flex-1 px-4 py-8 sm:px-8 lg:py-12"
 >
+    <div class="mb-7">
+        <span class="inline-flex rounded-full border border-blue-100 bg-white px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-blue-700 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-blue-300">Konsultasi</span>
+        <h1 class="mt-4 text-3xl font-black tracking-tight text-slate-950 dark:text-white sm:text-4xl">Ceritakan keluhan matamu</h1>
+        <p class="mt-2 max-w-2xl text-sm leading-6 text-slate-600 dark:text-slate-400 sm:text-base">Pilih tingkat keyakinan yang paling sesuai. Pertanyaan lanjutan akan muncul sesuai jawabanmu.</p>
+    </div>
+
     <form
         x-ref="form"
         action="{{ route('konsultasi.store') }}"
@@ -186,10 +192,7 @@
             <button
                 type="button"
                 @click="bukaModalReset()"
-                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full
-                      bg-blue-100 dark:bg-blue-950
-                      text-blue-800 dark:text-blue-200
-                      text-xs font-semibold transition cursor-pointer"
+                class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-600 shadow-sm transition hover:border-blue-200 hover:text-blue-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:text-blue-300"
             >
                 &larr; Kembali ke Beranda
             </button>
@@ -199,7 +202,7 @@
             <div class="space-y-6">
 
                 {{-- Petunjuk pengisian --}}
-                <div class="rounded-2xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900 p-4 text-sm text-blue-900 dark:text-blue-100 leading-relaxed">
+                <div class="rounded-2xl border border-blue-100 bg-blue-50/70 p-4 text-sm leading-relaxed text-blue-900 dark:border-blue-900/60 dark:bg-blue-950/30 dark:text-blue-100">
                     Anda <strong>tidak perlu menjawab semua pertanyaan</strong>. Jawab yang sesuai dengan keluhan Anda saja.
                     Bila Anda memilih <strong>Cukup Yakin</strong> atau lebih pada suatu pertanyaan,
                     pertanyaan lanjutan yang berkaitan akan muncul di bawahnya.
@@ -217,7 +220,7 @@
 
                             {{-- Pertanyaan lanjutan --}}
                             <template x-if="g.anak.length > 0">
-                                <div class="ml-3 sm:ml-8 pl-4 sm:pl-6 border-l-2 border-blue-300 dark:border-blue-800 space-y-4 pertanyaan-lanjutan-muncul">
+                                <div class="ml-3 space-y-4 border-l-2 border-blue-200 pl-4 dark:border-blue-900 sm:ml-8 sm:pl-6 pertanyaan-lanjutan-muncul">
                                     <p class="text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400">
                                         Pertanyaan lanjutan
                                     </p>
@@ -276,9 +279,7 @@
         <div
             @click.outside="tutupModal()"
             @keydown.escape.window="tutupModal()"
-            class="max-w-md w-full rounded-2xl bg-white dark:bg-slate-900
-                border border-slate-200 dark:border-slate-800
-                p-6 shadow-xl space-y-4"
+            class="max-w-md w-full space-y-4 rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-slate-800 dark:bg-slate-900"
         >
             {{-- Mode 1: Belum ada jawaban sama sekali --}}
             <template x-if="modal.type === 'kosong'">

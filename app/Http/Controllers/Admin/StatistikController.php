@@ -35,6 +35,7 @@ class StatistikController extends Controller
         foreach ($seluruhKonsultasi as $konsultasi) {
             $hasil = $this->getHasilTeratas($konsultasi->hasil);
 
+            // CF nol atau negatif bukan diagnosis positif, jadi tidak dihitung.
             if (!$hasil || (float) ($hasil['cf'] ?? 0) <= 0) {
                 continue;
             }
