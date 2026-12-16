@@ -17,7 +17,14 @@
 </head>
 <body class="min-h-screen bg-[#FDFDFC] dark:bg-[#0a0a0a] text-[#1b1b18] dark:text-slate-100 flex flex-col justify-between antialiased">
     <x-public-header />
-    <x-public-hasil :konsultasi="$konsultasi" :results="$results" :hasil-teratas="$hasilTeratas" />
+    <x-public-hasil
+        :konsultasi="$konsultasi"
+        :results="$results"
+        :hasil-teratas="$hasilTeratas"
+        :hasil-penyakit="$hasilPenyakit"
+        :hasil-kedua="$hasilKedua"
+        :hasil-penyakit-kedua="$hasilPenyakitKedua"
+    />
     <x-public-footer />
 </body>
 </html>

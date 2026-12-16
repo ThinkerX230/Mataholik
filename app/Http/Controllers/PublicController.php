@@ -3,10 +3,9 @@
 namespace App\Http\Controllers;
 
 use App\Models\Gejala;
+use App\Models\Konsultasi;
 use App\Models\Penyakit;
 use App\Models\Pertanyaan;
-use App\Models\Konsultasi;
-use App\Models\CfPakar;
 use App\Services\CertaintyFactorService;
 use App\Services\PertanyaanBertahapService;
 use Illuminate\Http\Request;
@@ -94,6 +93,16 @@ class PublicController extends Controller
 
         $results = collect(json_decode($konsultasi->hasil, true) ?? []);
         $hasilTeratas = $results->first();
+        $hasilPenyakit = ! empty($hasilTeratas['penyakit_kode'])
+            ? Penyakit::where('kode', $hasilTeratas['penyakit_kode'])->first()
+            : null;
+        $hasilKedua = $results
+            ->filter(fn (array $item): bool => (float) ($item['cf'] ?? 0) > 0)
+            ->slice(1, 1)
+            ->first();
+        $hasilPenyakitKedua = ! empty($hasilKedua['penyakit_kode'])
+            ? Penyakit::where('kode', $hasilKedua['penyakit_kode'])->first()
+            : null;
 
         $totalGejala = Gejala::count();
         $totalPenyakit = Penyakit::count();
@@ -108,6 +117,9 @@ class PublicController extends Controller
             'konsultasi' => $konsultasi,
             'results' => $results,
             'hasilTeratas' => $hasilTeratas,
+            'hasilPenyakit' => $hasilPenyakit,
+            'hasilKedua' => $hasilKedua,
+            'hasilPenyakitKedua' => $hasilPenyakitKedua,
         ]);
     }
 }

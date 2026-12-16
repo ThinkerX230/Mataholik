@@ -22,7 +22,7 @@
     <x-public-header />
 
     <div
-        x-data="{ activeBody: @js(($section ?? null) === 'hasil' ? 'hasil' : null) ?? sessionStorage.getItem('activeBody') ?? 'body' }"
+        x-data="{ activeBody: @js(($section ?? null) === 'hasil' ? 'hasil' : 'body') }"
         x-init="
             if (@js(($section ?? null) === 'hasil')) {
                 sessionStorage.setItem('activeBody', 'hasil');
@@ -52,6 +52,9 @@
                     :konsultasi="$konsultasi"
                     :results="$results"
                     :hasil-teratas="$hasilTeratas"
+                    :hasil-penyakit="$hasilPenyakit"
+                    :hasil-kedua="$hasilKedua"
+                    :hasil-penyakit-kedua="$hasilPenyakitKedua"
                 />
             @endif
         </div>
